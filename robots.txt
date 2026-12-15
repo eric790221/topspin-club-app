@@ -1,3 +1,2 @@
 User-agent: *
-Allow: /
-Sitemap: https://eric790221.github.io/topspin-club-app/sitemap.xml
+Disallow: /
